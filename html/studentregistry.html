@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<h1>Student Registration Form</h1>
+
+<body>
+    <fieldset>
+        <!--Start here-->
+        <legend>Personal Information</legend>
+        <form action="#" method="post">
+            <!--First Name-->
+            <label for="firstname">First Name:</label><br>
+            <input type="text" id="firstname" name="firstname" required><br><br>
+            <!--Middle Name-->
+            <label for="middlename">Middle Name:</label><br>
+            <input type="text" id="middlename" name="middlename"><br><br>
+            <!--Last Name-->
+            <label for="lastname">Last Name:</label><br>
+            <input type="text" id="lastname" name="lastname" required><br><br>
+            <!--Full Name-->
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" required><br><br>
+            <!--Gender-->
+            <label for="gender">Gender:</label><br><br>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female" required>
+            <label for="female">Female</label><br><br>
+            <!--Date of Birth-->
+            <label for="dateofbirth">Date of Birth:</label><br>
+            <input type="date" id="dateofbirth" name="dateofbirth" required><br><br>
+            <!--Age-->
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age" min="0" required><br><br>
+            <!--Nationality-->
+            <label for="nationality">Nationality:</label><br>
+            <input type="text" id="nationality" name="nationality" required><br><br>
+            <!--Religion-->
+            <label for="religion">Religion:</label><br>
+            <input type="text" id="religion" name="religion" required><br><br>
+            <!--Blood Type-->
+            <label for="bloodtype">Blood Type:</label><br>
+            <input type="text" id="bloodtype" name="bloodtype" required><br><br>
+            <!--Upload Profile Photo-->
+            <label for="profilephoto">Upload Profile Photo:</label><br>
+            <input type="file" id="profilephoto" name="profilephoto" accept="image/png, image/jpeg"><br><br>
+            <!--Marital Status-->
+            <label for="maritalstatus">Marital Status:</label><br>
+            <input type="radio" id="single" name="maritalstatus" value="single" required>
+            <label for="single">Single</label>
+            <input type="radio" id="married" name="maritalstatus" value="married" required>
+            <label for="married">Married</label>
+
+    </fieldset>
+    <fieldset>
+        <legend>Contact Information</legend>
+        <!--Email-->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required placeholder="example@gmail.com"><br><br>
+        <!--Mobile Number-->
+        <label for="mobile">Mobile Number:</label><br>
+        <input type="tel" id="mobile" name="mobile" required><br><br>
+        <!--Emergency Contact Information-->
+        <label for="emergencycontactname">Emergency Contact Name:</label><br>
+        <input type="number" id="emergencycontactname" name="emergencycontactname" required><br><br>
+        <label for="emergencycontactnumber">Emergency Contact Number:</label><br>
+        <input type="tel" id="emergencycontactnumber" name="emergencycontactnumber" required><br><br>
+        <!--Address-->
+        <label for="currentaddress">Current Address:</label><br>
+        <input type="text" id="currentaddress" name="currentaddress" required><br><br>
+        <label for="permanentaddress">Permanent Address:</label><br>
+        <input type="text" id="permanentaddress" name="permanentaddress" required><br><br>
+        <label for="city">City:</label><br>
+        <input type="text" id="city" name="city" required><br><br>
+        <label for="state">State:</label><br>
+        <input type="text" id="state" name="state" required><br><br>
+        <label for="country">Country:</label><br>
+        <input type="text" id="country" name="country" required><br><br>
+        <label for="zipcode">Zip Code:</label><br>
+        <input type="number" id="zipcode" name="zipcode" required><br><br>
+    </fieldset>
+    <fieldset>
+        <legend>Academic Information</legend>
+        <!--Department-->
+        <label for="department">Department:</label><br>
+        <input type="text" id="department" name="department" required><br><br>
+        <!--Program Type-->
+        <label for="programtype">Program Type:</label><br>
+        <input type="text" id="programtype" name="programtype" required><br><br>
+        <!--Academic Year-->
+        <label for="academicyear">Academic Year:</label><br>
+        <input type="text" id="academicyear" name="academicyear" required><br><br>
+        <!--Semester-->
+        <label for="semester">Semester:</label><br>
+        <input type="text" id="semester" name="semester" required><br><br>
+        <!--Previous School-->
+        <label for="previousschool">Previous School Attended:</label><br>
+        <input type="text" id="previousschool" name="previousschool" required><br><br>
+        <!--Student ID-->
+        <label for="studentid">Student ID (For Existing Students):</label><br>
+        <input type="text" id="studentid" name="studentid" min="4" max="10"><br><br>
+    </fieldset>
+    <fieldset>
+        <legend>Institutional Details</legend>
+        <!--Admission Type-->
+        <label for="admissiontype">Admission Type:</label><br>
+        <select id="admissiontype" name="admissiontype" required>
+            <option value="">Select Admission Type</option>
+            <option value="new">Regular</option>
+            <option value="transfer">Transfer</option>
+        </select><br><br>
+        <!--Mode of Study-->
+        <label for="modeofstudy">Mode of Study:</label><br>
+        <select id="modeofstudy" name="modeofstudy" required>
+            <option value="">Select Mode of Study</option>
+            <option value="online">Online</option>
+            <option value="onsite">Offline</option>
+        </select><br><br>
+        <!--Hostel Requirement-->
+        <label for="hostelrequirement">Hostel Requirement:</label><br>
+        <select id="hostelrequirement" name="hostelrequirement" required>
+            <option value="">Select Hostel Requirement</option>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select><br><br>
+        <!--Transportation Requirement-->
+        <label for="transportationrequirement">Transportation Requirement:</label><br>
+        <input type="text" id="transportationrequirement" name="transportationrequirement" required><br><br>
+        <!--Scholarship Applied-->
+        <label for="scholar">Scholarship Applied:</label><br>
+        <input type="text" id="scholar" name="scholar" required><br><br>
+        <!--Category-->
+        <label for="category">Category:</label><br>
+        <select id="category" name="category" required>
+            <option value="">Select Category</option>
+            <option value="general">General</option>
+            <option value="obc">OBC</option>
+            <option value="sc">SC</option>
+            <option value="st">ST</option>
+        </select><br><br>
+    </fieldset>
+    <fieldset>
+        <legend>Additional Information</legend>
+        <label for="hobbies">Hobbies:</label><br>
+        <input type="text" id="hobbies" name="hobbies"><br><br>
+        <label for="skills">Skills:</label><br>
+        <input type="text" id="skills" name="skills"><br><br>
+        <label for="languageknown">Languages Known:</label><br>
+        <input type="text" id="languageknown" name="languageknown"><br><br>
+    </fieldset>
+    <input type="reset" value="Reset">
+    <input type="submit" value="Submit">
+    </form>
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+</head>
+<h1>Student Survery Concern System</h1>
+
+<body>
+    <fieldset>
+        <legend>Student Information</legend>
+        <form action="studentform.html" method="post" enctype="multipart/form-data">
+            <label for="studentname">Student Name:</label><br>
+            <input type="text" id="studentname" name="studentname" placeholder="Enter student name" minlength="3" maxlength="50" required><br><br>
+            <label for="studentid">Student ID:</label><br>
+            <input type="text" id="studentid" name="studentid" placeholder="Enter student ID" minlength="3" maxlength="6" required><br><br>
+            <label for="studentemail">Student Email:</label><br>
+            <input type="email" id="studentemail" name="studentemail" placeholder="exampledate@student.nbscollege.edu.ph" required><br><br>
+            <label for="course">Course:</label><br>
+            <select id="course" name="course" required>
+                <option value="">Select Course</option>
+                <option value="BSCS">BS - Accountancy</option>
+                <option value="BSAIS">BS - Accounting Information System</option>
+                <option value="BSCS">BS - Computer Science</option>
+                <option value="BSEntrep">BS - Entrepreneurship</option>
+                <option value="BSTM">BS - Tourism Management</option><br><br>
+            </select><br><br>
+            <label for="yearlevel">Year Level:</label><br>
+            <select id="year" name="year" required>
+                <option value="">Select Year Level</option>
+                <option value="1st Year">1st Year</option>
+                <option value="2nd Year">2nd Year</option>
+                <option value="3rd Year">3rd Year</option>
+                <option value="4th Year">4th Year</option><br><br>
+            </select><br><br>
+            <label for="contact">Contact Number:</label><br>
+            <input type="tel" id="contact" name="contact" placeholder="Enter contact number" pattern="[0-9]{11}" required><br><br>
+            <label for="concern">Concern:</label><br>
+            <textarea id="concern" name="concern" placeholder="Enter your concern here" cols="50" rows="6" minlength="10" maxlength="500" required></textarea><br><br>
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit">
+        </form>
+    </fieldset>
+
+</body>
+
+</html>
